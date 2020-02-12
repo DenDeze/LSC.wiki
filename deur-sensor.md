@@ -25,8 +25,4 @@ ga naar http://192.168.1.2 (afhankelijk van het ip adres dat zichtbaar is in ter
 > restart 1
 
 
-*:https://github.com/arendst/Tasmota/wiki/Initial-Configuration#using-serial-terminal
-
-
-
 Klaar!
