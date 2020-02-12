@@ -14,3 +14,4 @@ Hierop is het handig om de batterijen te plaatsen in de module.
 Na het plaatsen van de batterijen op de knop achter op het device drukken waardoor deze tasmota opstart, aangezien de tuya chip maar even opstart is het aan te raden de usb naar ttl converter weer in te steken zodat de ESP chip continu spanning krijgt om de configuratie af te maken.
 
 Start termite op en volg de stappen op de pagina's:
+![](https://github.com/DenDeze/LSC/blob/master/Knipsel3.PNG)
