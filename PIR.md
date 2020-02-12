@@ -1,4 +1,4 @@
-Deur contact Tasmota setup:
+PIR Tasmota setup:
 
 via Termite met behulp van de usb naar TTL converter ([wiki tasmota](https://github.com/arendst/Tasmota/wiki/Initial-Configuration#using-serial-terminal)):
 
