@@ -14,6 +14,9 @@ Hierop is het handig om de batterijen te plaatsen in de module.
 Na het plaatsen van de batterijen op de knop achter op het device drukken waardoor deze tasmota opstart, aangezien de tuya chip maar even opstart is het aan te raden de usb naar ttl converter weer in te steken zodat de ESP chip continu spanning krijgt om de configuratie af te maken.
 
 Start termite op en volg de stappen op de pagina's afhankelijk van het device:
-https://github.com/DenDeze/LSC/wiki/deur-sensor
-https://github.com/DenDeze/LSC/wiki/pir
+
+[Deur Sensor](https://github.com/DenDeze/LSC/wiki/deur-sensor)
+
+[PIR](https://github.com/DenDeze/LSC/wiki/pir)
+
 ![](https://github.com/DenDeze/LSC/blob/master/Knipsel3.PNG)
