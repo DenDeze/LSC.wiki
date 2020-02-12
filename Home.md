@@ -1,5 +1,3 @@
-Welcome to the LSC wiki!
-
 Om de LSC modules van nieuwe firmware te voorzien is het aan te raden op de TYWE3S module te solderen.
 ![](https://hack42.nl/mediawiki/images/thumb/6/69/Tywe3s.png/300px-Tywe3s.png)
 
@@ -9,4 +7,6 @@ de volgende aansluitingen zijn noodzakelijk om te kunnen flashen:
  *  io0
  *  gnd
  *  vcc
+
+
 
