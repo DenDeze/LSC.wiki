@@ -8,5 +8,8 @@ de volgende aansluitingen zijn noodzakelijk om te kunnen flashen:
  *  gnd
  *  vcc
 
+Met als resultaat:
 
+![deur sensor](https://github.com/DenDeze/LSC/blob/master/IMG_8658.JPG)
+![pir](https://github.com/DenDeze/LSC/blob/master/IMG_8663.JPG)
 
