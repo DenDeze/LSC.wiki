@@ -10,7 +10,7 @@ ga naar http://192.168.1.2 (afhankelijk van het ip adres dat zichtbaar is in ter
 
 
 
-> Backlog mqtthost 192.168.2.11; mqttuser ; mqttpassword ; topic huis/pir; otaurl http://thehackbox.org/tasmota/release/tasmota.bin
+> Backlog mqtthost 192.168.2.11; mqttuser ; mqttpassword ; topic huis/deur; otaurl http://thehackbox.org/tasmota/release/tasmota.bin
 
 > module 54
 
