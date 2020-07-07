@@ -5,8 +5,6 @@ via Termite met behulp van de usb naar TTL converter ([wiki tasmota](https://git
 > Backlog ssid1 voorbeeldssid; password1 voorbeeldpsw; ssid2 ; password2
 
 
-
-
 ga naar http://192.168.1.2 (afhankelijk van het ip adres dat zichtbaar is in termite):
 open de console
 
