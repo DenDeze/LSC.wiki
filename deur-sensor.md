@@ -1,7 +1,7 @@
 Deur contact Tasmota setup:
 
 via Termite met behulp van de usb naar TTL converter ([wiki tasmota](https://github.com/arendst/Tasmota/wiki/Initial-Configuration#using-serial-terminal))*:
-> Backlog ssid1 voorbeeldssid; password1 voorbeeldpsw; ssid2 ; password2
+> Backlog ssid1 mijnrouter; password1 supergeheim; ssid2 ; password2
 
 
 
