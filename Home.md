@@ -13,5 +13,5 @@ Met als resultaat:
 ![deur sensor](https://github.com/DenDeze/LSC/blob/master/IMG_8658.JPG)
 ![pir](https://github.com/DenDeze/LSC/blob/master/IMG_8663.JPG)
 
-Start het flashen:
+Ga naar de volgende pagina voor informatie over het flashen:
 https://github.com/DenDeze/LSC/wiki/flashing
