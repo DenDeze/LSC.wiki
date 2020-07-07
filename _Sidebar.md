@@ -1,7 +1,9 @@
-[Home](https://github.com/DenDeze/LSC/wiki/home)  
+# Index
 
-[Flashing](https://github.com/DenDeze/LSC/wiki/flashing)  
+* [Home](https://github.com/DenDeze/LSC/wiki/home)  
 
-[deur sensor](https://github.com/DenDeze/LSC/wiki/deur-sensor)  
+* [Flashing](https://github.com/DenDeze/LSC/wiki/flashing)  
 
-[pir](https://github.com/DenDeze/LSC/wiki/pir)
+* [deur sensor](https://github.com/DenDeze/LSC/wiki/deur-sensor)  
+
+* [pir](https://github.com/DenDeze/LSC/wiki/pir)
